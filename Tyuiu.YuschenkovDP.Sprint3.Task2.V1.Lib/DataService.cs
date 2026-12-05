@@ -6,7 +6,7 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task2.V1.Lib
     {
         public double GetSumSeries(int startValue, int stopValue)
         {
-            double sum = 0;
+            double sumSeries = 0;
             int i = startValue;
 
             // Используем цикл do-while
@@ -14,12 +14,12 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task2.V1.Lib
             {
                 // Приводим i к double для корректной работы функции Math.Sin
                 // (1.0 / 2.0) гарантирует вещественное деление
-                sum += Math.Sin(i) * Math.Pow(1.0 / 2.0, 2);
+                sumSeries += Math.Sin(i) * Math.Pow(1.0 / 2.0, 2);
                 i++;
             }
             while (i <= stopValue);
 
-            return sum;
+            return Math.Round(sumSeries,3);
         }
     }
 }
