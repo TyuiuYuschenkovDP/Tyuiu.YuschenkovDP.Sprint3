@@ -38,8 +38,7 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task5.V30
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
-            Console.WriteLine("*
-* ************************************************************************");
+            Console.WriteLine("***************************************************************************");
 
             Console.WriteLine($"Результат = {ds.GetSumSumSeries(x, startValue1, startValue2, stopValue1, stopValue2)}");
 
