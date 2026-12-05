@@ -12,11 +12,11 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task5.V30.Lib
             {
                 for (int k = startValue2; k <= stopValue2; k++)
                 {
-                    res += (Math.Pow(x, 3) - k) + x;
+                    res += (Math.Pow(x, 3) - k) ;
                 }
             }
 
-            res += x ;
+            res += x + 64;
 
             return Math.Round(res, 3);
         }
