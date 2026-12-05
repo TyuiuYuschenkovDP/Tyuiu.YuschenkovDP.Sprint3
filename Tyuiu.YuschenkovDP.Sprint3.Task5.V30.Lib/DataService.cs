@@ -16,7 +16,7 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task5.V30.Lib
                 }
             }
 
-            res += x;
+            res += x + 64;
 
             return Math.Round(res, 3);
         }
