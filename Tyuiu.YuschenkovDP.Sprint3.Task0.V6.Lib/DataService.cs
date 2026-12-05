@@ -10,7 +10,7 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task0.V6.Lib
 
             for (int k = startValue; k <= stopValue; k++)
             {
-                multSeries *= 1.0 / Math.Pow(Math.Cos(5) + 1, k);
+                multSeries *= 1.0 / Math.Pow(Math.Cos(5) + 1, 2);
             }
 
             return Math.Round(multSeries, 3);
