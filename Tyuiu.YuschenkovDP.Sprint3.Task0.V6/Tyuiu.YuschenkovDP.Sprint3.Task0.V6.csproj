@@ -7,8 +7,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\Tyuiu.YuschenkovDP.Sprint3.Task0.V6.Lib\Tyuiu.YuschenkovDP.Sprint3.Task0.V6.Lib.csproj" />
-  </ItemGroup>
-
 </Project>
