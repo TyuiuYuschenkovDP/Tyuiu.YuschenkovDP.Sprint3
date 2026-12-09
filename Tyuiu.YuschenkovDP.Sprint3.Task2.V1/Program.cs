@@ -8,13 +8,13 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task2.V1
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #3 | Выполнил: Ющенков Д. П. | АСОИУб-26-1";
+            Console.Title = "Спринт #3 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
             Console.WriteLine("* Тема: Оператор цикла do...while                                         *");
             Console.WriteLine("* Задание #2                                                              *");
             Console.WriteLine("* Вариант #1                                                              *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-26-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу используя цикл do...while, которая вычисляет сумму     *");

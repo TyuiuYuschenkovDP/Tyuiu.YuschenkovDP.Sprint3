@@ -9,13 +9,13 @@ namespace Tyuiu.YuschenkovDP.Sprint3.Task0.V6
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #3 | Выполнил: Ющенков Д. П. | АСОИУб-26-1";
+            Console.Title = "Спринт #3 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
             Console.WriteLine("* Тема: Оператор цикла for                                                *");
             Console.WriteLine("* Задание #0                                                              *");
             Console.WriteLine("* Вариант #6                                                              *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-26-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу используя цикл for, которая вычисляет произведение     *");
